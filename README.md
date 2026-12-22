@@ -1,15 +1,15 @@
 # ESCPOS – Central Hub for Feature Requests
 
-Welcome to the central repository for the **ESCPOS printing libraries** maintained by [@DrBackmischung](https://github.com/DrBackmischung). This repository serves as the **official place to request new features** or propose enhancements that could benefit multiple language implementations.
+Welcome to the central repository for the **ESCPOS printing libraries** maintained by [@mathisneunzig](https://github.com/DrBackmischung). This repository serves as the **official place to request new features** or propose enhancements that could benefit multiple language implementations.
 
 ## 🚀 Supported Languages
 
 We provide open-source ESCPOS printer libraries in the following languages:
 
-- [Java](https://github.com/DrBackmischung/ESCPOS-Java)
-- [JavaScript](https://github.com/DrBackmischung/ESCPOS-JavaScript)
-- [TypeScript](https://github.com/DrBackmischung/ESCPOS-TypeScript)
-- [Python](https://github.com/DrBackmischung/ESCPOS-Python)
+- [Java](https://github.com/mathisneunzig/ESCPOS-Java)
+- [JavaScript](https://github.com/mathisneunzig/ESCPOS-JavaScript)
+- [TypeScript](https://github.com/mathisneunzig/ESCPOS-TypeScript)
+- [Python](https://github.com/mathisneunzig/ESCPOS-Python)
 
 ## ✅ Where to Report What
 
@@ -22,7 +22,7 @@ We provide open-source ESCPOS printer libraries in the following languages:
 
 ## 💬 How to Contribute a Feature Idea
 
-1. Go to the [Issues tab](https://github.com/DrBackmischung/ESCPOS/issues).
+1. Go to the [Issues tab](https://github.com/mathisneunzig/ESCPOS/issues).
 2. Clearly describe your idea, the use case, and optionally the target language(s).
 
 ---
