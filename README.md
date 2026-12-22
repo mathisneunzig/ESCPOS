@@ -1,6 +1,6 @@
 # ESCPOS – Central Hub for Feature Requests
 
-Welcome to the central repository for the **ESCPOS printing libraries** maintained by [@mathisneunzig](https://github.com/DrBackmischung). This repository serves as the **official place to request new features** or propose enhancements that could benefit multiple language implementations.
+Welcome to the central repository for the **ESCPOS printing libraries** maintained by [@mathisneunzig](https://github.com/mathisneunzig). This repository serves as the **official place to request new features** or propose enhancements that could benefit multiple language implementations.
 
 ## 🚀 Supported Languages
 
